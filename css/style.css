@@ -32,7 +32,7 @@ a {
 }
 
 .sec-title {
-  font-family: 'Antonio', sans-seif;
+  font-family: 'Antonio', sans-serif;
   font-size: 3rem;
   font-weight: 700;
   margin-bottom: 60px;
@@ -443,7 +443,6 @@ bg
 /*********************************************************************
 menu
 *********************************************************************/
-
 #menu {
   padding-top: 120px;
   background-color: #FFF;
@@ -968,7 +967,7 @@ SP
 
   .slick-slide {
     height: 30vh;
-    max-height: 350px;
+    min-height: 300px;
   }
   /*********************************************************************
   about
