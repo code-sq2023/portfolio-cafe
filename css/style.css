@@ -620,19 +620,20 @@ footer {
   margin-right: 20px;
 }
 
-.sns-item a{
+.sns-item{
   display: inline-block;
   height: 100%;
   transition: all 0.3s linear;
   transform: scale(1);
   opacity: 1;
+  cursor: pointer;
 }
 
-.sns-item a:hover{
+.sns-item:hover{
   transform: scale(1.1);
   opacity: 0.7;
 }
-.sns-item a img {
+.sns-item img {
   width: 100%;
   height: 100%;
 }
